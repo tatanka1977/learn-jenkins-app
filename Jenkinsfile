@@ -48,7 +48,7 @@ pipeline {
             }
             steps {
                 sh '''
-                    npm intall serve
+                    npm install serve
                     serve -s build
                     npx plawright test
                 '''
