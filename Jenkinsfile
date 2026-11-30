@@ -20,6 +20,7 @@ pipeline {
                 '''
             }
         }
+
         stage('Test') {
             gent {
                 docker {
@@ -35,5 +36,4 @@ pipeline {
             }
         }
     }
-
 }
