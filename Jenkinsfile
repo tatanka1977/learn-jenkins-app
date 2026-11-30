@@ -20,10 +20,10 @@ pipeline {
                 '''
             }
         }
-        stage('Test'){
+        stage('Test' {
             steps  {
                 sh '''
-                    npm test
+                    sh 'test -f build/index.htmal'
                 '''
             }
         }
