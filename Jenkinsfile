@@ -23,7 +23,7 @@ pipeline {
                 '''
             }
         }
-
+        */
         stage('Test') {
             agent {
                 docker {
@@ -38,7 +38,7 @@ pipeline {
                 '''
             }
         }
-        */
+
         stage('E2ETest') {
             agent {
                 docker {
@@ -48,7 +48,7 @@ pipeline {
             }
             steps {
                 sh '''
-                    npm intall -g serve
+                    npm intall serve
                     serve -s build
                     npx plawright test
                 '''
