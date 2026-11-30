@@ -21,9 +21,16 @@ pipeline {
             }
         }
         stage('Test') {
-            steps  {
+            gent {
+                docker {
+                    image 'node:18-alpine'
+                    reuseNode true
+                } 
+            }
+            steps {
                 sh '''
-                    sh 'test -f build/index.htmal'
+                    test -f build/index.html
+                    npm test 
                 '''
             }
         }
